@@ -1,0 +1,11 @@
+.env
+backend/.env
+backend/classes.json
+frontend/.env
+frontend/node_modules/
+frontend/dist/
+backend/.venv/
+**/__pycache__/
+.DS_Store
+outputs/
+work/

@@ -1,0 +1,7 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+httpx==0.28.1
+python-dotenv==1.1.0
+agora-token-builder==1.0.0
+pydantic==2.11.4
+agora-agents==2.7.2
